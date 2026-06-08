@@ -1,0 +1,27 @@
+Summary: Exploratory Data Analysis
+
+Dataset: Healthcare Stroke Dataset
+
+The Healthcare Stroke Dataset contains 5,110 records and 12 features, including age, gender, BMI, average glucose level, hypertension, heart disease, smoking status, and work type. It is used to study factors associated with stroke occurrence. Through analysis, I found that older patients are more likely to experience a stroke. Higher glucose levels, hypertension, and heart disease also appear to increase stroke risk. Overall, the dataset provided a understanding of how medical and lifestyle factors can influence health outcomes.
+
+Challenges Faced
+
+One major challenge was handling missing values in the BMI column. Missing entries were stored as "N/A", causing the column to be read as an object type instead of a numeric type. I had to clean the data and convert the column before analysis.
+
+Another challenge was understanding the class imbalance in the Healthcare Stroke Dataset. The stroke column had few positive cases. This made some visualizations harder to read and interpret. For example the stroke=1 bar was very small compared to the stroke=0 bar. It looked almost invisible at first.
+
+Most Useful Visualizations
+
+The Age vs Stroke boxplot was the most informative visualization. It clearly showed that stroke patients are generally older than non-stroke patients.
+
+The correlation heatmap was also very helpful. It gave a picture of how all numerical features relate to each other and to the stroke column at once in the Healthcare Stroke Dataset. 
+
+The scatter plot of Age vs Average Glucose Level colored by stroke was interesting. It showed that stroke cases cluster in a region of the plot. This suggested that both these features together are important for the Healthcare Stroke Dataset.
+
+Key Insights and Learning
+
+The analysis showed that age is the strongest factor associated with stroke. Higher glucose levels, hypertension, and heart disease also appeared as important risk factors. Smoking showed a slight association with increased stroke occurrence. The dataset's strong class imbalance is an important consideration for future analysis and modeling.
+
+What I learned about EDA
+
+This project taught me that real-world data is rarely clean and requires preprocessing before analysis. I learned the importance of checking data types, handling missing values, and using visualizations to uncover patterns. Writing observations for each plot helped strengthen my understanding. Most importantly, I learned that Exploratory Data Analysis is a critical first step in any data analysis project, helping prevent incorrect assumptions and conclusions.
